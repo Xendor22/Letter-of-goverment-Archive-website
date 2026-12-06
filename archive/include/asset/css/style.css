@@ -16,3 +16,34 @@
 ::-webkit-scrollbar-thumb:hover {
     background: #94a3b8;
 }
+
+/* Collapsible Hover Sidebar */
+.sidebar-hover {
+    width: 4rem; /* Compact rail width */
+    transition: width 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar-hover:hover {
+    width: 16rem; /* Full width on hover */
+}
+
+.sidebar-hover .sidebar-label {
+    opacity: 0;
+    max-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    transition: opacity 160ms ease, max-width 220ms ease;
+}
+
+.sidebar-hover:hover .sidebar-label {
+    opacity: 1;
+    max-width: 12rem;
+}
+
+.sidebar-hover .sidebar-user-details {
+    display: none;
+}
+
+.sidebar-hover:hover .sidebar-user-details {
+    display: block;
+}
